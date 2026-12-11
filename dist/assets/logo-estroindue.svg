@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">EstroInDue Parrucchieri</title>
+  <desc id="desc">Logo ovale rosa con la scritta Estro in Due Parrucchieri</desc>
+  <ellipse cx="320" cy="160" rx="307" ry="151" fill="#fff" stroke="#e6008a" stroke-width="5"/>
+  <text x="36" y="190" fill="#e6008a" font-family="cursive" font-size="105" font-style="italic">Estro in</text>
+  <text x="370" y="234" fill="#e6008a" font-family="cursive" font-size="154" font-style="italic">D</text>
+  <text x="518" y="228" fill="#e6008a" font-family="cursive" font-size="58" font-style="italic">ue</text>
+  <text x="94" y="280" fill="#151318" font-family="Arial, sans-serif" font-size="42" letter-spacing="9">PARRUCCHIERI</text>
+</svg>

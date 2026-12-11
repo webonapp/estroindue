@@ -1,18 +1,15 @@
-# Gestionale Salone Semplice
+# EstroInDue — Gestionale salone
 
-Bozza dimostrativa di un gestionale per un salone di parrucchieri.
+Interfaccia gestionale per un salone di parrucchieri, con agenda, rubrica clienti, listino e riepiloghi. La schermata parte vuota, senza nominativi o appuntamenti dimostrativi.
 
-## Avvio rapido
+## Pubblicare con GitHub Pages
 
-Apri `dist/index.html` nel browser. La demo usa dati di esempio e conserva le modifiche in `localStorage` sul dispositivo e nel browser correnti.
+1. Carica nel repository tutti i file e le cartelle contenuti nello ZIP.
+2. Apri **Settings → Pages**.
+3. In **Build and deployment**, seleziona **Deploy from a branch**.
+4. Scegli il branch `main` e la cartella `/ (root)`, poi premi **Save**.
+5. Attendi che GitHub Pages mostri il link del sito. La pagina iniziale apre il gestionale.
 
-## Funzioni incluse
+## Dati e privacy
 
-- Panoramica con agenda giornaliera, incassi e servizi più richiesti
-- Calendario settimanale con navigazione tra settimane
-- Rubrica clienti con ricerca e note
-- Listino con durata e prezzo dei trattamenti
-- Riepilogo statistico del mese
-- Moduli per aggiungere appuntamenti, clienti e servizi
-
-Questa bozza non usa ancora un database condiviso né gestisce accessi, backup o sincronizzazione tra dispositivi. I nomi e i dati visualizzati sono di esempio.
+Questa bozza salva gli inserimenti nel `localStorage` del browser e del dispositivo correnti. Non sincronizza i dati con altri dispositivi e non include un database, accessi o backup. Per iniziare, aggiungi clienti, servizi e appuntamenti dal gestionale.
